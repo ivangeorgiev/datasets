@@ -1,3 +1,5 @@
+The SQLite sample database provided by SQLTutorial is the Chinook Database, which is licensed under the permissive MIT License. This license permits commercial use, modification, and redistribution, provided that the original copyright notice and attribution to creator Luis Rocha are included. For more details, visit [SQLTutorial](https://www.sqlitetutorial.net/sqlite-sample-database/).
+
 * https://www.sqlitetutorial.net/sqlite-sample-database/
 * https://github.com/lerocha/chinook-database/
 
