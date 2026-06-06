@@ -1,6 +1,9 @@
 
 
-Source: https://datahub.io/core/population
+Source:
+
+* https://datahub.io/core/population
+* https://datahub.io/core/inflation
 
 ## Schema
 
@@ -74,6 +77,35 @@ SELECT population FROM 'parquet-dimensional/population_fact.parquet' p
        WHERE c.country_name = 'Bulgaria'
              AND p.year >= 1990
        ORDER BY p.year;
+```
+
+Import inflation dimensional data
+
+```sql
+-- Update year dimension
+MERGE INTO year_dim
+USING (SELECT DISTINCT "Year" AS year FROM 'inflation-gdp.csv') AS src
+ON year_dim.year = src.year
+WHEN NOT MATCHED THEN INSERT (year) VALUES (src.year);
+
+-- Update country dimension
+MERGE INTO country_dim AS target
+USING (SELECT DISTINCT "Country Code" AS country_code, "Country" AS country_name FROM 'inflation-gdp.csv') AS src
+ON target.country_code = src.country_code
+WHEN MATCHED AND target.country_name != src.country_name THEN
+  UPDATE SET country_name = src.country_name
+WHEN NOT MATCHED THEN
+  INSERT (country_code, country_name) VALUES (src.country_code, src.country_name);
+
+-- Create inflation_gdp fact
+CREATE TABLE inflation_gdp_fact AS SELECT "Country Code" AS country_code, "Year" AS year, "Inflation" AS inflation FROM 'inflation-gdp.csv';
+
+-- Query the inflation mart
+SELECT i.year, i.inflation FROM inflation_gdp_fact i
+       JOIN country_dim c USING(country_code)
+       WHERE c.country_name = 'Bulgaria'
+             AND i.year >= 1990
+       ORDER BY i.year;
 ```
 
 

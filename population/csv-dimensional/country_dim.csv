@@ -93,7 +93,7 @@ LTU,Lithuania
 LVA,Latvia
 MCO,Monaco
 MDA,Moldova
-MEA,"Middle East, North Africa, Afghanistan & Pakistan"
+MEA,Middle East & North Africa
 MNE,Montenegro
 NAM,Namibia
 NCL,New Caledonia
@@ -104,7 +104,7 @@ SLE,Sierra Leone
 TCA,Turks and Caicos Islands
 TCD,Chad
 TEA,East Asia & Pacific (IDA & IBRD countries)
-TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)"
+TMN,Middle East & North Africa (IDA & IBRD countries)
 TON,Tonga
 TSS,Sub-Saharan Africa (IDA & IBRD countries)
 TUR,Turkiye
@@ -150,7 +150,7 @@ LTE,Late-demographic dividend
 MAR,Morocco
 MHL,Marshall Islands
 MIC,Middle income
-MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+MNA,Middle East & North Africa (excluding high income)
 OSS,Other small states
 PST,Post-demographic dividend
 PYF,French Polynesia
