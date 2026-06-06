@@ -7,13 +7,13 @@ The SQLite sample database provided by SQLTutorial is the Chinook Database, whic
 
 ## Database Diagram 1
 
-![sqlite-sample-database-color](/Users/ivangeorgiev/Desktop/sandbox/data/chinook/sqlite-sample-database-color.jpg)
+![sqlite-sample-database-color](sqlite-sample-database-color.jpg)
 
 ## Database Diagram 2
 
 
 
-![Data Model](/Users/ivangeorgiev/Desktop/sandbox/data/chinook/data-model.png)
+![Data Model](data-model.png)
 
 
 
