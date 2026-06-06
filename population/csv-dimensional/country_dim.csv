@@ -1,0 +1,266 @@
+country_code,country_name
+ALB,Albania
+BDI,Burundi
+BEL,Belgium
+BEN,Benin
+BMU,Bermuda
+BOL,Bolivia
+CHN,China
+COL,Colombia
+CUW,Curacao
+CYM,Cayman Islands
+CZE,Czechia
+FCS,Fragile and conflict affected situations
+GTM,Guatemala
+IBT,IDA & IBRD total
+IDB,IDA blend
+IRN,"Iran, Islamic Rep."
+IRQ,Iraq
+ITA,Italy
+JAM,Jamaica
+KAZ,Kazakhstan
+KGZ,Kyrgyz Republic
+LAC,Latin America & Caribbean (excluding high income)
+LKA,Sri Lanka
+MDG,Madagascar
+MNG,Mongolia
+OMN,Oman
+PER,Peru
+PHL,Philippines
+PNG,Papua New Guinea
+PRK,"Korea, Dem. People's Rep."
+PSE,West Bank and Gaza
+QAT,Qatar
+ROU,Romania
+RWA,Rwanda
+SGP,Singapore
+STP,Sao Tome and Principe
+SVN,Slovenia
+TUV,Tuvalu
+ZMB,Zambia
+AND,Andorra
+BGR,Bulgaria
+BWA,Botswana
+CHI,Channel Islands
+DMA,Dominica
+GIB,Gibraltar
+IBD,IBRD only
+IND,India
+KWT,Kuwait
+LMC,Lower middle income
+LSO,Lesotho
+LUX,Luxembourg
+MAF,St. Martin (French part)
+MOZ,Mozambique
+NAC,North America
+POL,Poland
+PRT,Portugal
+PSS,Pacific island small states
+SLV,El Salvador
+SSF,Sub-Saharan Africa
+SUR,Suriname
+SWE,Sweden
+SXM,Sint Maarten (Dutch part)
+SYR,Syrian Arab Republic
+TEC,Europe & Central Asia (IDA & IBRD countries)
+TZA,Tanzania
+VIR,Virgin Islands (U.S.)
+ZAF,South Africa
+AZE,Azerbaijan
+BFA,Burkina Faso
+BRA,Brazil
+BTN,Bhutan
+CHE,Switzerland
+CIV,Cote d'Ivoire
+COG,"Congo, Rep."
+CUB,Cuba
+CYP,Cyprus
+EAR,Early-demographic dividend
+EAS,East Asia & Pacific
+FIN,Finland
+GAB,Gabon
+GBR,United Kingdom
+GEO,Georgia
+GNQ,Equatorial Guinea
+HPC,Heavily indebted poor countries (HIPC)
+HUN,Hungary
+IDN,Indonesia
+IDX,IDA only
+LCA,St. Lucia
+LCN,Latin America & Caribbean
+LDC,Least developed countries: UN classification
+LTU,Lithuania
+LVA,Latvia
+MCO,Monaco
+MDA,Moldova
+MEA,"Middle East, North Africa, Afghanistan & Pakistan"
+MNE,Montenegro
+NAM,Namibia
+NCL,New Caledonia
+NER,Niger
+PRE,Pre-demographic dividend
+SEN,Senegal
+SLE,Sierra Leone
+TCA,Turks and Caicos Islands
+TCD,Chad
+TEA,East Asia & Pacific (IDA & IBRD countries)
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)"
+TON,Tonga
+TSS,Sub-Saharan Africa (IDA & IBRD countries)
+TUR,Turkiye
+UKR,Ukraine
+ARG,Argentina
+ARM,Armenia
+CAF,Central African Republic
+CEB,Central Europe and the Baltics
+CMR,Cameroon
+COM,Comoros
+ERI,Eritrea
+FRA,France
+HIC,High income
+JOR,Jordan
+KOR,"Korea, Rep."
+LAO,Lao PDR
+MUS,Mauritius
+MYS,Malaysia
+NOR,Norway
+PAN,Panama
+PLW,Palau
+RUS,Russian Federation
+ABW,Aruba
+AGO,Angola
+ARB,Arab World
+BLZ,Belize
+CPV,Cabo Verde
+CSS,Caribbean small states
+DEU,Germany
+DOM,Dominican Republic
+ECS,Europe & Central Asia
+EGY,"Egypt, Arab Rep."
+EMU,Euro area
+ESP,Spain
+FSM,"Micronesia, Fed. Sts."
+GRL,Greenland
+GUM,Guam
+IDA,IDA total
+ISL,Iceland
+KIR,Kiribati
+LBY,Libya
+LTE,Late-demographic dividend
+MAR,Morocco
+MHL,Marshall Islands
+MIC,Middle income
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+OSS,Other small states
+PST,Post-demographic dividend
+PYF,French Polynesia
+SAU,Saudi Arabia
+SSA,Sub-Saharan Africa (excluding high income)
+TLS,Timor-Leste
+TSA,South Asia (IDA & IBRD)
+UMC,Upper middle income
+USA,United States
+UZB,Uzbekistan
+VGB,British Virgin Islands
+WLD,World
+AFG,Afghanistan
+AFW,Africa Western and Central
+ASM,American Samoa
+ATG,Antigua and Barbuda
+AUS,Australia
+BHS,"Bahamas, The"
+BRN,Brunei Darussalam
+CHL,Chile
+DZA,Algeria
+EAP,East Asia & Pacific (excluding high income)
+ECU,Ecuador
+EST,Estonia
+FJI,Fiji
+GNB,Guinea-Bissau
+GUY,Guyana
+HTI,Haiti
+JPN,Japan
+KEN,Kenya
+KNA,St. Kitts and Nevis
+LBR,Liberia
+LMY,Low & middle income
+MAC,"Macao SAR, China"
+MDV,Maldives
+MNP,Northern Mariana Islands
+NLD,Netherlands
+NRU,Nauru
+NZL,New Zealand
+PAK,Pakistan
+SSD,South Sudan
+SST,Small states
+SWZ,Eswatini
+THA,Thailand
+URY,Uruguay
+VUT,Vanuatu
+YEM,"Yemen, Rep."
+ZWE,Zimbabwe
+AFE,Africa Eastern and Southern
+ARE,United Arab Emirates
+BRB,Barbados
+CAN,Canada
+COD,"Congo, Dem. Rep."
+CRI,Costa Rica
+ETH,Ethiopia
+EUU,European Union
+FRO,Faroe Islands
+HND,Honduras
+HRV,Croatia
+IMN,Isle of Man
+IRL,Ireland
+MEX,Mexico
+MLI,Mali
+MMR,Myanmar
+MRT,Mauritania
+NGA,Nigeria
+NIC,Nicaragua
+OED,OECD members
+PRY,Paraguay
+TGO,Togo
+TJK,Tajikistan
+TUN,Tunisia
+UGA,Uganda
+VEN,"Venezuela, RB"
+VNM,Viet Nam
+AUT,Austria
+BGD,Bangladesh
+BHR,Bahrain
+BIH,Bosnia and Herzegovina
+BLR,Belarus
+DJI,Djibouti
+DNK,Denmark
+ECA,Europe & Central Asia (excluding high income)
+GHA,Ghana
+GIN,Guinea
+GMB,"Gambia, The"
+GRC,Greece
+GRD,Grenada
+HKG,"Hong Kong SAR, China"
+ISR,Israel
+KHM,Cambodia
+LBN,Lebanon
+LIC,Low income
+LIE,Liechtenstein
+MKD,North Macedonia
+MLT,Malta
+MWI,Malawi
+NPL,Nepal
+PRI,Puerto Rico (US)
+SAS,South Asia
+SDN,Sudan
+SLB,Solomon Islands
+SMR,San Marino
+SOM,"Somalia, Fed. Rep."
+SRB,Serbia
+SVK,Slovak Republic
+SYC,Seychelles
+TKM,Turkmenistan
+TLA,Latin America & the Caribbean (IDA & IBRD countries)
+TTO,Trinidad and Tobago
+VCT,St. Vincent and the Grenadines
+WSM,Samoa
+XKX,Kosovo
